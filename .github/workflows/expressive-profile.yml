@@ -22,16 +22,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Update project cards
+        shell: bash
+        run: node scripts/update-projects.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
       - uses: metawka/expressive-profile@v1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
-      - name: Remove footer credit
+      - name: Remove footer credit and save project list
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           sed -i '/Made with Expressive Profile/d' README.md
           rm -f assets/credit-light.svg assets/credit-dark.svg
-          git add README.md assets
-          git diff --cached --quiet || git commit -m "Remove footer credit"
+          git add README.md assets profile.json
+          git diff --cached --quiet || git commit -m "Update profile"
           git push

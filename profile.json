@@ -119,10 +119,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "dnevnik-widget",
-      "SaveBot",
+      "NFT-Market",
+      "KeyMacro",
       "KeyLaunch",
-      "NFT-Market"
+      "dnevnik-widget"
     ],
     "overrides": {
       "dnevnik-widget": {
@@ -133,6 +133,11 @@
       "SaveBot": {
         "text": "Архиватор Telegram Business: алерты об удалении и правке сообщений, локальное хранение медиа.",
         "icon": "brand:telegram",
+        "shape": "cookie12"
+      },
+      "KeyMacro": {
+        "text": "Запись и воспроизведение макросов клавиатуры и мыши для Windows.",
+        "icon": "bolt",
         "shape": "cookie12"
       },
       "KeyLaunch": {
