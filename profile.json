@@ -181,9 +181,9 @@
         "style": "filled"
       },
       {
-        "icon": "widgets",
-        "label": "Дневник.ру",
-        "url": "https://github.com/Fokslk/dnevnik-widget",
+        "icon": "brand:telegram",
+        "label": "Написать",
+        "url": "https://t.me/Foksi4ek",
         "style": "tonal"
       }
     ]
