@@ -119,10 +119,10 @@
   "projects": {
     "source": "manual",
     "repos": [
+      "Chess-Helper",
       "primery-saytov",
       "NFT-Market",
-      "KeyMacro",
-      "KeyLaunch"
+      "KeyMacro"
     ],
     "overrides": {
       "dnevnik-widget": {
