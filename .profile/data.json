@@ -1,8 +1,8 @@
 {
- "key": "2fc0ddb7",
+ "key": "4cd699a9",
  "stars": 0,
- "contributions": 49,
- "repos": 7,
+ "contributions": 60,
+ "repos": 8,
  "followers": 1,
  "languages": [
   [
@@ -14,16 +14,24 @@
    575950
   ],
   [
+   "TypeScript",
+   371445
+  ],
+  [
    "Kotlin",
    150475
   ],
   [
+   "CSS",
+   57808
+  ],
+  [
    "HTML",
-   16729
+   22841
   ],
   [
    "JavaScript",
-   1440
+   17713
   ]
  ],
  "days": [
@@ -118,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 11,
     "day": 9,
     "today": true
    },
@@ -128,11 +136,31 @@
   ]
  ],
  "streak": {
-  "current": 3,
-  "longest": 3
+  "current": 4,
+  "longest": 4
  },
  "pins": [],
  "all": [
+  {
+   "name": "Chess-Helper",
+   "url": "https://github.com/Fokslk/Chess-Helper",
+   "text": "Локальный шахматный помощник для Chess.com и Lichess: Stockfish и Maia3 на устройстве, без аккаунта и облака.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "chess",
+    "chess-com",
+    "chrome-extension",
+    "lichess",
+    "local-first",
+    "maia3",
+    "manifest-v3",
+    "privacy",
+    "react",
+    "stockfish"
+   ]
+  },
   {
    "name": "primery-saytov",
    "url": "https://github.com/Fokslk/primery-saytov",
