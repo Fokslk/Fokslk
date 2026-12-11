@@ -119,10 +119,10 @@
   "projects": {
     "source": "manual",
     "repos": [
+      "OSINT-Hub",
       "Chess-Helper",
       "primery-saytov",
-      "NFT-Market",
-      "KeyMacro"
+      "NFT-Market"
     ],
     "overrides": {
       "dnevnik-widget": {
