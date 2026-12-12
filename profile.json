@@ -119,10 +119,10 @@
   "projects": {
     "source": "manual",
     "repos": [
+      "TG-Mailer",
       "OSINT-Hub",
       "Chess-Helper",
-      "primery-saytov",
-      "NFT-Market"
+      "primery-saytov"
     ],
     "overrides": {
       "dnevnik-widget": {
