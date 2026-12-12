@@ -1,13 +1,13 @@
 {
- "key": "a2f05a68",
+ "key": "eb31fd41",
  "stars": 0,
- "contributions": 65,
- "repos": 9,
+ "contributions": 93,
+ "repos": 10,
  "followers": 1,
  "languages": [
   [
    "Python",
-   694826
+   811493
   ],
   [
    "C#",
@@ -136,23 +136,39 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 9,
     "day": 11,
     "today": false
    },
    {
-    "c": 0,
+    "c": 22,
     "day": 12,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 6,
-  "longest": 6
+  "current": 7,
+  "longest": 7
  },
  "pins": [],
  "all": [
+  {
+   "name": "TG-Mailer",
+   "url": "https://github.com/Fokslk/TG-Mailer",
+   "text": "На заказ",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "aiogram",
+    "mailer",
+    "python",
+    "telegram",
+    "telegram-bot",
+    "telethon"
+   ]
+  },
   {
    "name": "OSINT-Hub",
    "url": "https://github.com/Fokslk/OSINT-Hub",
