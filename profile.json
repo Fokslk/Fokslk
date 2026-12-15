@@ -119,10 +119,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "TG-Mailer",
-      "OSINT-Hub",
-      "Chess-Helper",
-      "primery-saytov"
+      "TG-FAQ-Bot",
+      "TG-Booking-Bot",
+      "TG-Shop-Bot",
+      "TG-Mailer"
     ],
     "overrides": {
       "dnevnik-widget": {
