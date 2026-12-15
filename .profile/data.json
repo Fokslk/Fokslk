@@ -1,13 +1,13 @@
 {
- "key": "8a3e889f",
+ "key": "979714e4",
  "stars": 0,
- "contributions": 98,
- "repos": 10,
+ "contributions": 107,
+ "repos": 13,
  "followers": 1,
  "languages": [
   [
    "Python",
-   849255
+   1191139
   ],
   [
    "C#",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 9,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,11 +132,38 @@
   ]
  ],
  "streak": {
-  "current": 8,
-  "longest": 8
+  "current": 9,
+  "longest": 9
  },
  "pins": [],
  "all": [
+  {
+   "name": "TG-FAQ-Bot",
+   "url": "https://github.com/Fokslk/TG-FAQ-Bot",
+   "text": "Шаблон Telegram-бота FAQ и поддержки на aiogram 3 + SQLite",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "TG-Booking-Bot",
+   "url": "https://github.com/Fokslk/TG-Booking-Bot",
+   "text": "Шаблон Telegram-бота записи клиентов на aiogram 3 + SQLite",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "TG-Shop-Bot",
+   "url": "https://github.com/Fokslk/TG-Shop-Bot",
+   "text": "Шаблон Telegram-бота магазина на aiogram 3 + SQLite",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
   {
    "name": "TG-Mailer",
    "url": "https://github.com/Fokslk/TG-Mailer",
