@@ -119,10 +119,10 @@
   "projects": {
     "source": "manual",
     "repos": [
+      "rezclip",
+      "TG-Wallet-Bot",
       "TG-FAQ-Bot",
-      "TG-Booking-Bot",
-      "TG-Shop-Bot",
-      "TG-Mailer"
+      "TG-Booking-Bot"
     ],
     "overrides": {
       "dnevnik-widget": {
