@@ -1,37 +1,37 @@
 {
- "key": "1ec3110f",
+ "key": "75ac15a1",
  "stars": 0,
- "contributions": 107,
- "repos": 13,
+ "contributions": 112,
+ "repos": 15,
  "followers": 1,
  "languages": [
   [
    "Python",
-   1191139
+   1283358
   ],
   [
    "C#",
    693573
   ],
   [
+   "JavaScript",
+   541832
+  ],
+  [
    "TypeScript",
    387855
+  ],
+  [
+   "CSS",
+   270764
   ],
   [
    "Kotlin",
    150475
   ],
   [
-   "CSS",
-   99179
-  ],
-  [
-   "JavaScript",
-   71572
-  ],
-  [
    "HTML",
-   45217
+   46745
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 17,
     "today": true
    },
@@ -140,15 +140,33 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 9
  },
  "pins": [],
  "all": [
   {
+   "name": "rezclip",
+   "url": "https://github.com/Fokslk/rezclip",
+   "text": "RezClip: бесплатные вертикальные клипы из стримов. Работает в браузере без регистрации и оплаты.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "TG-Wallet-Bot",
+   "url": "https://github.com/Fokslk/TG-Wallet-Bot",
+   "text": "Telegram-бот: продажа «Активация кошелька ТГ»",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "TG-FAQ-Bot",
    "url": "https://github.com/Fokslk/TG-FAQ-Bot",
-   "text": "Шаблон Telegram-бота FAQ и поддержки на aiogram 3 + SQLite",
+   "text": "Шаблон Telegram-бота FAQ и поддержки",
    "fork": false,
    "stars": 0,
    "language": "Python",
@@ -157,7 +175,7 @@
   {
    "name": "TG-Booking-Bot",
    "url": "https://github.com/Fokslk/TG-Booking-Bot",
-   "text": "Шаблон Telegram-бота записи клиентов на aiogram 3 + SQLite",
+   "text": "Шаблон Telegram-бота записи клиентов",
    "fork": false,
    "stars": 0,
    "language": "Python",
@@ -166,7 +184,7 @@
   {
    "name": "TG-Shop-Bot",
    "url": "https://github.com/Fokslk/TG-Shop-Bot",
-   "text": "Шаблон Telegram-бота магазина на aiogram 3 + SQLite",
+   "text": "Шаблон Telegram-бота магазина",
    "fork": false,
    "stars": 0,
    "language": "Python",
