@@ -1,21 +1,21 @@
 {
- "key": "8e9ede22",
+ "key": "8f212fd3",
  "stars": 0,
- "contributions": 112,
- "repos": 15,
+ "contributions": 115,
+ "repos": 16,
  "followers": 1,
  "languages": [
   [
    "Python",
-   1283358
+   1373382
+  ],
+  [
+   "JavaScript",
+   710910
   ],
   [
    "C#",
    693573
-  ],
-  [
-   "JavaScript",
-   541832
   ],
   [
    "TypeScript",
@@ -23,7 +23,7 @@
   ],
   [
    "CSS",
-   270764
+   336637
   ],
   [
    "Kotlin",
@@ -31,7 +31,7 @@
   ],
   [
    "HTML",
-   46745
+   48367
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 18,
     "today": true
    },
@@ -144,11 +144,20 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 9
  },
  "pins": [],
  "all": [
+  {
+   "name": "telegram-shop-template",
+   "url": "https://github.com/Fokslk/telegram-shop-template",
+   "text": "На заказ",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
   {
    "name": "rezclip",
    "url": "https://github.com/Fokslk/rezclip",
