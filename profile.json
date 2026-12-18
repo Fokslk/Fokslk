@@ -119,10 +119,10 @@
   "projects": {
     "source": "manual",
     "repos": [
+      "telegram-shop-template",
       "rezclip",
       "TG-Wallet-Bot",
-      "TG-FAQ-Bot",
-      "TG-Booking-Bot"
+      "TG-FAQ-Bot"
     ],
     "overrides": {
       "dnevnik-widget": {
